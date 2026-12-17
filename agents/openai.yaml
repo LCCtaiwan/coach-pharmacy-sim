@@ -1,0 +1,13 @@
+interface:
+  display_name: "臨床教師備課指引"
+  short_description: "用臨床工作中的白話協助備課，需要時一次只問一題，正式教案保留專業用語。"
+  default_prompt: "請用 $coach-pharmacy-sim 沿用我的資料整理教案，資料夠就直接寫。需要我決定時，用臨床工作中的白話一次問一件事。"
+  icon_small: "assets/icon.svg"
+  icon_large: "assets/icon.svg"
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
